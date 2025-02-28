@@ -1,3 +1,1 @@
-El algoritmo por inserción es un algoritmo de fácil aplicación que permite el ordenamiento de una lista.
-
-Su funcionamiento consiste en el recorrido por la lista seleccionando en cada iteración un valor como clave y compararlo con el resto insertándolo en el lugar correspondiente.
+La complejidad del peor caso (y del caso promedio) del algoritmo de ordenamiento por inserción es O(n²) . Esto significa que, en el peor de los casos, el tiempo que se tarda en ordenar una lista es proporcional al cuadrado del número de elementos de la lista. La complejidad temporal del mejor caso del algoritmo de ordenamiento por inserción es O(n).
